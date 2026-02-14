@@ -1,0 +1,73 @@
+<h1>Gerenciador de usuarios</h1>
+<p>Encontre os usuarios cadastrados, crie um novo, altere ou remova</p>
+
+
+<h2>Cadastrar </h2>
+
+<form onsubmit="">
+
+
+    <label> 
+        Digite seu nome:
+        <input class="InputNome"/>
+    </label>
+
+<br> <br/>
+    <label> 
+        Digite sua senha:
+         <input type="password" class="InputSenha"/>
+    </label>
+
+<br> <br/>
+    <label> 
+        Digite seu email:
+         <input type="email" class="InputEmail"/>
+    </label>
+
+<br> <br/>
+    <button type="submit" onclick="salvar()">Cadastrar</button>
+    <button type="reset">cancelar</button>
+
+
+<form onsubmit="salvar()">
+</form>    
+
+<hr/>
+
+<h2>Listagem</h2>
+
+<table border class="TabelaListagem">
+    <tr>
+        <th>Nome</th>
+        <th>Email</th>
+        <th>Senha</th>
+    </tr>
+
+
+</table>
+
+<script>
+
+    function salvar(e){
+        
+        e.preventDefault()
+
+        let nome = document.querySelector(".InputNome").value
+        let email = document.querySelector(".InputEmail").value 
+        let senha = document.querySelector(".InputSenha").value
+        let conteudo = 
+        `<tr>
+        <td>${nome}</td>
+        <td>${email}</td>
+        <td>${senha}</td>
+        </tr>`
+
+        document.querySelector(".TabelaListagem").innerHTML += conteudo
+    
+    }
+
+
+
+
+
+<script/>

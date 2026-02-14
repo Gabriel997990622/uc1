@@ -1,0 +1,36 @@
+<h1>DOM</h1>
+<p>Manipular HTML usando java script</p>
+<hr/>
+
+<p class= "textomensagem">Aqui aparece uma mensagem</p>
+<button onclick="TrocarMensagem()">Exibir mensagem</button>
+
+
+<hr>
+
+<p class="sol_lua"></p>
+
+<button onclick="sol()">feliz</button>
+<button onclick="lua()">triste</button>
+
+
+<script>
+
+function TrocarMensagem(){
+
+    let mensagem = "liro liro vai voltar"
+    document.querySelector(".textomensagem").innerHTML = mensagem
+}
+function sol(){
+
+    let lua = "boa noite"
+    document.querySelector(".sol_lua").innerHTML = lua
+}
+function lua(){
+
+    let sol = "bom dia"
+    document.querySelector(".sol_lua").innerHTML = sol
+}
+
+
+</script>

@@ -1,0 +1,40 @@
+<button ><a href=""></a></button>
+<h1>Como criar campos de interação com o usuario</h1>
+<hr/>
+<form onsubmit="salvar()">
+
+
+    <p>Digite seu nome: </p>
+<input minlength="3"  required="true"  reqclass="inputNome"/>
+
+<button></button>
+
+
+<p>Digite sua senha: </p>
+<input type="password" class="inputSenha" input minlength="5"  required="true"/>
+<br/>
+<br/>
+
+<button onclick="salvar()">Salvar</button>
+
+</form>
+
+
+<script>
+
+    function salvar(){
+
+        let nome = document.querySelector(".inputNome").value 
+            alert(`Seja bem vindo ${nome}`)
+    
+            let senha = document.querySelector(".inputSenha").value
+            if (senha == 123){
+                alert("Senha correta")
+
+            }else{ 
+                alert("Senha incorreta")
+            }
+        
+ }
+
+</script>

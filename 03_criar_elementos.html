@@ -1,0 +1,30 @@
+<h1>criar HTML pelo java script</h1>
+
+<hr/>
+
+
+
+
+<input class="inputItem" placeholder="Digite um item...">
+<button onclick="criar()">Criar</button>
+
+
+<ul class="listacompras">
+
+    <li>pão</li>
+    <li>manteiga</li>
+
+</ul>
+
+
+
+
+<script>
+
+function criar(){
+    let item = document.querySelector(".inputItem").value
+    document.querySelector(".listaCompras").innerHTML += "<li>"+item+"</li>"
+    
+}
+
+</script>

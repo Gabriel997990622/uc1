@@ -1,0 +1,31 @@
+<h1>Funçoes</h1>
+<p>como criar funções em java script e misturar com HTML</p>
+<button onclick="MostrarMensagem()">Mostrar mensagem</button>
+<button onclick="OutraMensagem()">Mostrar outra mensagem</button>
+
+
+
+<script>
+
+
+    function OutraMensagem(){
+        let nome = prompt("Digite seu nome: ")
+        alert(`Seja bem vindo ${nome}`)
+
+        if (nome == null || nome == ""){
+            alert("o nome não pode ser vazio!")
+            OutraMensagem()
+            return
+        }
+        
+    }
+    let salario = 2000
+
+    let bonus = 300
+    
+    let inss = 25
+    
+    let usuario = "Astolfo"
+    alert(`Seja bem vindo, ${usuario}. Seu salario junto com o bonus é ${salario + bonus}, porem ira ser descontado o valor do inss de ${inss}. 
+    O valor final sera de ${salario + inss - bonus}`)
+</script>

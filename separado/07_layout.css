@@ -1,0 +1,56 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body{
+    font-family: "Roboto Condensed", sans-serif;
+    color: #000000;
+    background-color: cornflowerblue;
+}
+
+.menuSuperior{
+    background-color: #5bf589;
+    text-align: center;
+
+
+/*ESPAÇAMENTO*/
+
+margin: 200px;
+padding: 50px;
+
+}
+
+
+.menuSuperiorBotão{
+    background-color: #000000; color: rgb(255, 0, 0);
+    text-decoration: none;
+    padding: 10px 50px;
+    border-radius: 5000px;
+    box-shadow: 20px 14px 0px #435f40;
+}
+
+.menuSuperiorBotão:hover{
+    background-color: #506b4f; color: rgb(255, 0, 0);
+    text-decoration: none;
+    padding: 10px 50px;
+    border-radius: 5000px;
+    box-shadow: 20px 14px 0px #302c2c;
+    transition: 0.5s;
+}
+
+.card{
+    background-color: #e4f0e7;
+    text-align: center;
+    margin: 50px;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 20px 14px 0px #435f40;
+}
+
+.classBotao{
+    background-color: #000000; color: rgb(255, 0, 0);
+    text-decoration: none;
+    padding: 10px 50px;
+    border-radius: 5000px;
+    box-shadow: 20px 14px 0px #435f40;
+}

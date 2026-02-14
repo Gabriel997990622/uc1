@@ -1,0 +1,95 @@
+<h1>Gerenciador de Anúncios</h1>
+
+<p>Cadastar anuncios</p>
+
+
+
+<form onsubmit="salvar(event)">
+    <label>
+        Digite o nome da empresa:
+         <input type="text" class="InputNome"/>
+    </label>
+
+
+<br> <br/>
+    <label>
+        Digite a descrição da empresa:
+         <input type="text" class="InputDescricao"/>
+    </label>
+
+
+<br> <br/>
+    <label>
+      adicione uma imagem da empresa:
+            <input type="file" accept="image/*" class="InputImagem" placeholder="coloque a imagem!"/>
+
+         
+    </label>
+
+<br><br/>
+    <label>
+        Digite o link do site da empresa:
+         <input type="url" class="InputLink"/>
+    </label>
+
+
+<br><br/>
+<script>
+ function salvar(e){
+        
+        e.preventDefault()
+
+        let nome = document.querySelector(".InputNome").value
+        let descricao = document.querySelector(".InputDescricao").value 
+        let imagem = document.querySelector(".InputImagem").files[0]
+        let link = document.querySelector(".InputLink").value
+
+        if(imagem) {
+            let leitor = new FileReader()
+            leitor.onload = function(evento) {
+                let imagemURL = evento.target.result
+                let conteudo = 
+                `<tr>
+                <td><img src="${imagemURL}" style="max-width: 100px; height: auto;"/></td>
+                <td>${nome}</td>
+                <td>${descricao}</td>
+                <td><a href="${link}" target="_blank">Visitar site</a></td>
+                </tr>`
+
+                document.querySelector(".TabelaListagem").innerHTML += conteudo
+                
+                
+                document.querySelector("form").reset()
+            }
+            leitor.readAsDataURL(imagem)
+        } else {
+            alert("Por favor, selecione uma imagem!")
+        }
+    }
+</script>
+
+<br> <br/>
+    <button type="submit">Cadastrar</button> 
+    <button type="reset">cancelar</button>
+
+
+
+</form>
+
+<hr/>
+
+<h2>Anúncios Cadastrados</h2>
+
+<table border>
+    <thead>
+        <tr >
+            <th>Imagem</th>
+            <th>Empresa</th>
+            <th>Descrição</th>
+            <th>Link</th>
+        </tr>
+    </thead>
+    <tbody class="TabelaListagem">
+        
+    </tbody>
+</table>
